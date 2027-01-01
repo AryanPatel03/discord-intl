@@ -99,6 +99,16 @@ const NoRepeatedPluralOptions = createNativeRule({
     },
   },
 });
+const NoStrayPound = createNativeRule({
+  diagnosticName: 'NoStrayPound',
+  meta: {
+    type: 'problem',
+    docs: {
+      description: 'Warn about unescaped `#` outside plural and selectordinal arms',
+      category: 'Suspicious',
+    },
+  },
+});
 const NoTrimmableWhitespace = createNativeRule({
   diagnosticName: 'NoTrimmableWhitespace',
   meta: {
@@ -225,6 +235,7 @@ module.exports = {
   NoMissingPluralOther,
   NoRepeatedPluralNames,
   NoRepeatedPluralOptions,
+  NoStrayPound,
   NoTrimmableWhitespace,
   NoUnicodeVariableNames,
   NoUnnecessaryPlural,

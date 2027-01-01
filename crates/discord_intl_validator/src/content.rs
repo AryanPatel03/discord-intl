@@ -57,6 +57,7 @@ pub fn validate_translation_value(message: &MessageValue, locale: &str) -> Vec<V
     run_validator!(NoInvalidOrdinalSelector, locale, message, diagnostics);
     run_validator!(NoUnknownOrdinalLocale, locale, message, diagnostics);
     run_validator!(NoNonCanonicalExactSelectors, locale, message, diagnostics);
+    run_validator!(NoStrayPound, locale, message, diagnostics);
 
     diagnostics
 }
